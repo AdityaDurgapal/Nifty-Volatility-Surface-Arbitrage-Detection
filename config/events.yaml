@@ -1,0 +1,18 @@
+# Key Indian market events, Jan 2025 – Jun 2026.
+# RBI dates are MPC *decision announcement* days (last day of the meeting).
+# Budget 2025 (Feb 1) fell on a Saturday: NSE ran a special live trading session.
+window_days: 5          # trading days on each side of the event
+calendar_pad_days: 9    # calendar days padded on each side when downloading
+
+events:
+  - {date: 2025-02-01, type: budget, label: "Union Budget FY26"}
+  - {date: 2025-02-07, type: rbi,    label: "RBI MPC Feb-2025 (25bp cut)"}
+  - {date: 2025-04-09, type: rbi,    label: "RBI MPC Apr-2025"}
+  - {date: 2025-06-06, type: rbi,    label: "RBI MPC Jun-2025"}
+  - {date: 2025-08-06, type: rbi,    label: "RBI MPC Aug-2025"}
+  - {date: 2025-10-01, type: rbi,    label: "RBI MPC Oct-2025"}
+  - {date: 2025-12-05, type: rbi,    label: "RBI MPC Dec-2025"}
+  - {date: 2026-02-01, type: budget, label: "Union Budget FY27"}
+  - {date: 2026-02-06, type: rbi,    label: "RBI MPC Feb-2026"}
+  - {date: 2026-04-08, type: rbi,    label: "RBI MPC Apr-2026"}
+  - {date: 2026-06-05, type: rbi,    label: "RBI MPC Jun-2026"}

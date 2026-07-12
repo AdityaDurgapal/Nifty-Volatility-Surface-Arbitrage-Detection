@@ -1,0 +1,37 @@
+{
+  "trading_days": 123,
+  "raw_option_rows": 203963,
+  "clean_iv_quotes": 63390,
+  "svi_slices_fitted": 944,
+  "median_fit_rmse_volpts": 0.803,
+  "p90_fit_rmse_volpts": 1.804,
+  "butterfly_violations": {
+    "n": 31,
+    "of": 944,
+    "pct": 3.28
+  },
+  "calendar_violations": {
+    "n": 117,
+    "of": 821,
+    "pct": 14.25
+  },
+  "raw_convexity_violations": {
+    "n": 2354,
+    "of_triples": 31948
+  },
+  "events_analysed": 11,
+  "event_summary": {
+    "budget": {
+      "n_events": 2,
+      "avg_runup_volpts": -2.02,
+      "avg_crush_volpts": -0.78,
+      "max_crush_volpts": -1.78
+    },
+    "rbi": {
+      "n_events": 9,
+      "avg_runup_volpts": 0.14,
+      "avg_crush_volpts": -0.56,
+      "max_crush_volpts": -4.91
+    }
+  }
+}

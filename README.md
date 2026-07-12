@@ -1,4 +1,4 @@
-# Nifty-Volatility-Surface-Arbitrage-Detection
+# Nifty Volatility Surface: SVI Construction, Arbitrage Detection & Event Studies
 
 **Builds the Nifty 50 implied-volatility surface from real NSE end-of-day option data, calibrates SVI smiles, scans for static-arbitrage violations, and measures how the surface deforms around RBI policy decisions and Union Budget days.**
 
